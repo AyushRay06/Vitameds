@@ -17,67 +17,85 @@ interface Division {
 
 const DIVISIONS: Division[] = [
   {
-    id: "medical-equipment",
+    id: "medical-devices",
     num: "01",
-    name: "Medical Equipment",
-    subtitle: "ICU Monitors · Infusion & Suction",
-    description: "Multi-parameter patient monitors, defibrillators, and high-vacuum clinical suction units.",
-    slug: "medical-equipment",
+    name: "Medical Devices",
+    subtitle: "Monitors · Infusion · Diagnostics",
+    description: "Precision patient monitors, infusion pumps, pulse oximeters, and clinical diagnostic devices.",
+    slug: "medical-devices",
     image: "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80",
   },
   {
-    id: "hospital-furniture",
+    id: "medical-equipments",
     num: "02",
+    name: "Medical Equipments",
+    subtitle: "OT Systems · Autoclaves · Suction",
+    description: "Shadowless LED OT lights, horizontal CSSD autoclaves, defibrillators, and high-vacuum suction units.",
+    slug: "medical-equipments",
+    image: "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80",
+  },
+  {
+    id: "hospital-furniture",
+    num: "03",
     name: "Hospital Furniture",
     subtitle: "5-Function ICU Beds · OT Tables",
-    description: "Motorized ICU beds, emergency crash carts, and hydraulic surgical examination tables.",
+    description: "Motorized ICU beds, emergency crash carts, stretchers, and hydraulic surgical examination tables.",
     slug: "hospital-furniture",
     image: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=80",
   },
   {
-    id: "pharma",
-    num: "03",
-    name: "Pharma",
+    id: "rapid-test-kits",
+    num: "04",
+    name: "Rapid Test Kits",
+    subtitle: "Point-of-Care · Immunoassays",
+    description: "High-sensitivity rapid diagnostic test kits for infectious diseases, cardiac markers, and clinical screening.",
+    slug: "rapid-test-kits",
+    image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80",
+  },
+  {
+    id: "pharmaceuticals",
+    num: "05",
+    name: "Pharmaceuticals",
     subtitle: "IV Fluids · Sterile Formulations",
-    description: "Sterile infusion solutions, clinical injectables, and hospital-grade formulations.",
-    slug: "medical-disposables",
+    description: "Sterile infusion solutions, clinical injectables, and hospital-grade pharmaceutical formulations.",
+    slug: "pharmaceuticals",
     image: "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1200&q=80",
   },
   {
-    id: "medical-disposable",
-    num: "04",
-    name: "Medical Disposable",
+    id: "medical-disposables",
+    num: "06",
+    name: "Medical Disposables",
     subtitle: "Syringes · IV Cannulas · PPE",
-    description: "Gamma-sterilized syringes, infusion sets, cannulas, and sterile surgical drapes.",
+    description: "Gamma-sterilized syringes, infusion sets, IV cannulas, gloves, and sterile surgical drapes.",
     slug: "medical-disposables",
     image: "https://images.unsplash.com/photo-1583912267670-6575ad3726f9?auto=format&fit=crop&w=1200&q=80",
   },
   {
-    id: "hospital-dressing",
-    num: "05",
-    name: "Hospital Dressing",
+    id: "hospital-dressings",
+    num: "07",
+    name: "Hospital Dressings",
     subtitle: "Sterile Gauze · Surgical Swabs",
-    description: "Absorbent cotton rolls, sterile gauze pads, and surgical wound care dressings.",
-    slug: "ward-icu-holloware",
+    description: "Absorbent cotton rolls, sterile gauze pads, crepe bandages, and surgical wound care dressings.",
+    slug: "hospital-dressings",
     image: "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=1200&q=80",
   },
   {
-    id: "diagnostics",
-    num: "06",
-    name: "Diagnostics",
-    subtitle: "Ultrasound · ECG · Analyzers",
-    description: "Digital ECG machines, ultrasound scanners, and automated clinical lab analyzers.",
-    slug: "medical-equipment",
-    image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80",
+    id: "rehabilitation-aids",
+    num: "08",
+    name: "Rehabilitation Aids",
+    subtitle: "Wheelchairs · Mobility · Braces",
+    description: "Ergonomic wheelchairs, walkers, orthopedic supports, and patient recovery mobility equipment.",
+    slug: "rehabilitation-aids",
+    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80",
   },
   {
-    id: "surgical-equipment",
-    num: "07",
-    name: "Surgical Equipment",
-    subtitle: "OT Lights · Forceps · Autoclaves",
-    description: "Shadowless LED OT lights, German-grade forceps, and horizontal CSSD autoclaves.",
-    slug: "surgical-instruments",
-    image: "https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=1200&q=80",
+    id: "laboratory-items",
+    num: "09",
+    name: "Laboratory Items",
+    subtitle: "Glassware · Centrifuges · Pipettes",
+    description: "Clinical centrifuges, micropipettes, borosilicate glassware, specimen containers, and lab consumables.",
+    slug: "laboratory-items",
+    image: "https://images.unsplash.com/photo-1582719471384-894fbb16e074?auto=format&fit=crop&w=1200&q=80",
   },
 ];
 
@@ -103,7 +121,7 @@ export default function ProductCategoriesSection() {
         <div className="mb-14 space-y-3">
           <span className="doe-tag block">02 · Clinical Divisions</span>
           <h2 className="font-editorial text-[clamp(40px,4.8vw,74px)] font-normal tracking-[-0.035em] leading-[0.98] text-[#0b0f0d]">
-            Seven specialized <em className="italic font-light text-[#163f35]">divisions.</em>
+            Nine specialized <em className="italic font-light text-[#163f35]">divisions.</em>
           </h2>
         </div>
 
@@ -168,9 +186,6 @@ export default function ProductCategoriesSection() {
                             />
                           </div>
                         </div>
-                        <p className="text-sm text-[#454c48] leading-relaxed">
-                          {div.description}
-                        </p>
                         <Link
                           href="#contact"
                           className="inline-flex items-center gap-2.5 h-10 pl-4 pr-1.5 rounded-full bg-[#163f35] text-white text-xs font-semibold"
@@ -254,12 +269,8 @@ export default function ProductCategoriesSection() {
               </svg>
             </div>
 
-            {/* Clean caption & CTA below the paper cutout */}
-            <div className="mt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-1">
-              <p className="text-xs sm:text-sm text-[#454c48] max-w-md leading-relaxed">
-                <strong className="text-[#0b0f0d] font-semibold">{current.name}:</strong>{" "}
-                {current.description}
-              </p>
+            {/* CTA below the paper cutout */}
+            <div className="mt-5 flex justify-end px-1">
               <Link
                 href="#contact"
                 className="shrink-0 inline-flex items-center gap-2.5 h-10 pl-4 pr-1.5 rounded-full bg-[#163f35] text-white text-xs font-semibold hover:bg-[#11332b] transition-colors"

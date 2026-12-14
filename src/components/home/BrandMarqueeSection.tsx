@@ -5,17 +5,28 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
 const BRAND_NAMES = [
-  { name: "Siemens Healthineers", category: "Diagnostics & Imaging" },
-  { name: "GE HealthCare", category: "Monitoring & USG" },
-  { name: "Philips Healthcare", category: "Clinical Telemetry" },
+  { name: "Ethicon", category: "Surgical Sutures & Closure" },
+  { name: "Johnson & Johnson", category: "MedTech & Surgical" },
+  { name: "Siemens Healthcare", category: "Diagnostics & Imaging" },
+  { name: "Philips", category: "Clinical Telemetry" },
+  { name: "Abbott", category: "Diagnostics & Vascular" },
+  { name: "Terumo", category: "Interventional & Blood" },
+  { name: "Karl Storz", category: "Endoscopy & OT Suites" },
+  { name: "Merit Medical", category: "Interventional Devices" },
+  { name: "Boston Scientific", category: "Interventional & Endoscopy" },
+  { name: "Asahi", category: "Catheters & Guidewires" },
+  { name: "Cook Medical", category: "Minimally Invasive Devices" },
+  { name: "GE Healthcare", category: "Monitoring & USG" },
   { name: "Mindray", category: "Vital Signs & Anesthesia" },
-  { name: "Dräger", category: "Ventilation & CSSD" },
-  { name: "Stryker", category: "OT Systems & Endoscopy" },
-  { name: "B. Braun", category: "Infusion & Holloware" },
-  { name: "Olympus", category: "Surgical Optics" },
-  { name: "Baxter", category: "Renal Care & Dialysis" },
-  { name: "Karl Storz", category: "Surgical Suites" },
-  { name: "VitaMed OEM", category: "Delhi NCR · Faridabad" },
+  { name: "Drager", category: "Ventilation & CSSD" },
+  { name: "Stryker", category: "OT Systems & Orthopedics" },
+  { name: "B Braun", category: "Infusion & Surgical" },
+  { name: "Covidien", category: "Surgical & Respiratory" },
+  { name: "Medtronic", category: "Critical Care & Surgical" },
+  { name: "Baxter", category: "Renal Care & IV Therapy" },
+  { name: "Teleflex", category: "Vascular & Airway" },
+  { name: "BD", category: "Disposables & Diagnostics" },
+  { name: "Biosensor", category: "Cardiac & Clinical Care" },
 ];
 
 export default function BrandMarqueeSection() {
@@ -30,7 +41,7 @@ export default function BrandMarqueeSection() {
             </h2>
           </div>
           <p className="lg:col-span-5 text-sm text-[#454c48] leading-relaxed lg:justify-self-end max-w-md">
-            Authorized supply and OEM compatibility across 15+ trusted international clinical manufacturers.
+            Authorized supply and OEM compatibility across leading international clinical manufacturers.
           </p>
         </div>
 

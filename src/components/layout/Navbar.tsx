@@ -7,13 +7,15 @@ import { ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
 import QuoteModal from "@/components/ui/QuoteModal";
 
 const NAV_CATEGORIES = [
-  { id: "medical-equipment", num: "01", name: "Medical Equipment", sub: "ICU Monitors · Infusion" },
-  { id: "hospital-furniture", num: "02", name: "Hospital Furniture", sub: "5-Function ICU Beds · OT" },
-  { id: "pharma", num: "03", name: "Pharma", sub: "IV Fluids · Formulations" },
-  { id: "medical-disposable", num: "04", name: "Medical Disposable", sub: "Syringes · Cannulas · PPE" },
-  { id: "hospital-dressing", num: "05", name: "Hospital Dressing", sub: "Sterile Gauze · Swabs" },
-  { id: "diagnostics", num: "06", name: "Diagnostics", sub: "Ultrasound · ECG · Labs" },
-  { id: "surgical-equipment", num: "07", name: "Surgical Equipment", sub: "OT Lights · Autoclaves" },
+  { id: "medical-devices", num: "01", name: "Medical Devices" },
+  { id: "medical-equipments", num: "02", name: "Medical Equipments" },
+  { id: "hospital-furniture", num: "03", name: "Hospital Furniture" },
+  { id: "rapid-test-kits", num: "04", name: "Rapid Test Kits" },
+  { id: "pharmaceuticals", num: "05", name: "Pharmaceuticals" },
+  { id: "medical-disposables", num: "06", name: "Medical Disposables" },
+  { id: "hospital-dressings", num: "07", name: "Hospital Dressings" },
+  { id: "rehabilitation-aids", num: "08", name: "Rehabilitation Aids" },
+  { id: "laboratory-items", num: "09", name: "Laboratory Items" },
 ];
 
 const NAV_TEAR_BOTTOM =
@@ -106,7 +108,7 @@ export default function Navbar() {
                           <div className="w-[460px] border border-[#163f35]/15 bg-white p-3 shadow-[0_20px_44px_-12px_rgba(11,15,13,0.18)]">
                             <div className="px-2.5 pb-2 mb-2 border-b border-dashed border-[#163f35]/15 flex items-center justify-between">
                               <span className="font-mono text-[10px] uppercase tracking-[0.15em] text-[#163f35]">
-                                7 Clinical Divisions
+                                9 Clinical Divisions
                               </span>
                               <span className="font-mono text-[10px] text-[#454c48]">
                                 VitaMed Catalogue
@@ -118,19 +120,14 @@ export default function Navbar() {
                                   key={cat.id}
                                   href="#categories"
                                   onClick={() => selectDivision(cat.id)}
-                                  className="group/item flex items-start gap-2.5 rounded-md px-2.5 py-2 hover:bg-[#f2efe6] transition-colors"
+                                  className="group/item flex items-center gap-2.5 rounded-md px-2.5 py-2 hover:bg-[#f2efe6] transition-colors"
                                 >
-                                  <span className="font-mono text-[10px] text-[#163f35]/70 pt-0.5">
+                                  <span className="font-mono text-[10px] text-[#163f35]/70">
                                     {cat.num}
                                   </span>
-                                  <div className="min-w-0">
-                                    <span className="block text-[13px] font-semibold text-[#0b0f0d] group-hover/item:text-[#163f35] leading-tight">
-                                      {cat.name}
-                                    </span>
-                                    <span className="block text-[10.5px] text-[#454c48] truncate mt-0.5">
-                                      {cat.sub}
-                                    </span>
-                                  </div>
+                                  <span className="text-[13px] font-semibold text-[#0b0f0d] group-hover/item:text-[#163f35] leading-tight truncate">
+                                    {cat.name}
+                                  </span>
                                 </a>
                               ))}
                             </div>
@@ -229,18 +226,13 @@ export default function Navbar() {
                                 key={cat.id}
                                 href="#categories"
                                 onClick={() => selectDivision(cat.id)}
-                                className="flex items-center justify-between gap-2 rounded px-2.5 py-2 hover:bg-[#f2efe6] transition-colors"
+                                className="flex items-center gap-2.5 rounded px-2.5 py-2 hover:bg-[#f2efe6] transition-colors"
                               >
-                                <div className="flex items-baseline gap-2.5 min-w-0">
-                                  <span className="font-mono text-[10px] text-[#163f35]/70">
-                                    {cat.num}
-                                  </span>
-                                  <span className="text-xs font-semibold text-[#0b0f0d] truncate">
-                                    {cat.name}
-                                  </span>
-                                </div>
-                                <span className="text-[10px] text-[#454c48] shrink-0">
-                                  {cat.sub}
+                                <span className="font-mono text-[10px] text-[#163f35]/70">
+                                  {cat.num}
+                                </span>
+                                <span className="text-xs font-semibold text-[#0b0f0d] truncate">
+                                  {cat.name}
                                 </span>
                               </a>
                             ))}

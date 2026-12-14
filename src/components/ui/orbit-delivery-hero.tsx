@@ -1236,10 +1236,10 @@ function App({ showHeader = true, onQuoteClick = null }) {
     )}
     <main><section className="hero" aria-labelledby="hero-title">
       <div className="hero-copy">
-        <p className="eyebrow">PRECISION MEDICAL INFRASTRUCTURE</p>
-        <h1 id="hero-title">Medical Grade.<br />Delivered<br /><em>Worldwide.</em></h1>
+        <p className="eyebrow">MANUFACTURING · EXPORTS · DISTRIBUTION</p>
+        <h1 id="hero-title">Everything<br />Healthcare. One Trusted<br /><em>Partner.</em></h1>
         <p className="hero-description">
-          Direct factory distribution of ICU monitors, surgical beds, and autoclaves to 1,200+ hospitals.
+          A growing portfolio of 1,000+ healthcare products, backed by manufacturing expertise and an extensive global distribution network.
         </p>
         <div className="hero-actions">
           <a href="#categories" className="explore-button">

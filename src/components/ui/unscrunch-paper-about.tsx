@@ -325,10 +325,10 @@ const SHORT_CREASES = (() => {
 })();
 
 const HIGHLIGHTS = [
-  { label: "Certifications", value: "ISO 13485 · WHO-GMP · CE" },
-  { label: "Catalogue", value: "1,500+ Medical Products" },
-  { label: "Global Reach", value: "20+ Countries Served" },
-  { label: "Client Base", value: "1,200+ Happy Clients" },
+  { label: "Certifications", value: "ISO · CE · WHO-GMP Plant" },
+  { label: "Experience", value: "10+ Years in Healthcare" },
+  { label: "Global Reach", value: "30+ Countries Served" },
+  { label: "Portfolio", value: "9 Core Product Divisions" },
 ];
 
 export default function UnscrunchPaperAbout() {
@@ -538,22 +538,29 @@ export default function UnscrunchPaperAbout() {
                 01 · About VitaMed Surgicals
               </span>
               <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#454c48]">
-                Delhi NCR · India
+                New Delhi · India
               </span>
             </div>
 
-            <div className="space-y-5">
-              <h2 className="font-editorial text-[clamp(30px,3.8vw,52px)] font-normal tracking-[-0.03em] leading-[1.06] text-[#0b0f0d] max-w-4xl">
-                A Delhi-based{" "}
+            <div className="space-y-4">
+              <h2 className="font-editorial text-[clamp(34px,4.4vw,56px)] font-normal tracking-[-0.035em] leading-[1.04] text-[#0b0f0d] max-w-4xl">
+                A New Delhi-based{" "}
                 <em className="italic font-light text-[#163f35]">
-                  medical manufacturer &amp; export company
-                </em>{" "}
-                built for global healthcare.
+                  medical manufacturing, distribution &amp; export company.
+                </em>
               </h2>
 
-              <p className="text-sm sm:text-base text-[#454c48] leading-[1.75] max-w-3xl">
-                Serving hospitals, clinics, NGOs, government tenders, and distributors worldwide, VitaMed Surgicals supplies a complete range of medical disposables, clinical devices, hospital equipment and furniture, rapid test kits, surgical dressings, and pharmaceuticals sourced from globally trusted manufacturers. Our strength is simple: genuine products, competitive pricing, export-ready documentation, and a team that responds fast.
-              </p>
+              <div className="space-y-3 text-sm sm:text-[15px] text-[#454c48] leading-[1.7] max-w-4xl">
+                <p>
+                  VitaMed Surgicals is a New Delhi-based medical manufacturing, distribution and export company. For the past 10 years, we have been supplying quality healthcare products to customers in more than 30 countries, including hospitals, clinics, NGOs, government institutions and distributors.
+                </p>
+                <p>
+                  We manufacture a comprehensive range of Medical Devices, Medical Equipment, Hospital Furniture, Rapid Test Kits, Pharmaceuticals, Medical Disposables &amp; Consumables, Hospital Dressings, Rehabilitation Aids and Laboratory Items. We also distribute leading global brands, giving our customers a single, dependable source for their healthcare requirements.
+                </p>
+                <p>
+                  Quality is at the core of everything we do. VitaMed Surgicals is an ISO and CE certified company with a WHO-GMP verified plant, reflecting our commitment to safety, consistency and international standards. With genuine products, competitive pricing, export-ready documentation and a responsive team, we aim to be a long-term partner in better healthcare worldwide.
+                </p>
+              </div>
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-6 border-t border-dashed border-[rgba(22,63,53,0.2)]">
