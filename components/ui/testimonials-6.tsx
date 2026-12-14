@@ -3,89 +3,88 @@
 import React, { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 import { InfiniteSlider } from "@/components/ui/infinite-slider";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { rng } from "@/components/ui/pushpin-tear-footer";
 
 export type Testimonial = {
+  title: string;
   quote: string;
-  image: string;
   name: string;
-  role: string;
+  role?: string;
   company?: string;
 };
 
 const DEFAULT_MEDICAL_TESTIMONIALS: Testimonial[] = [
   {
+    title: "Reliable Medical Equipment Supply",
     quote:
-      "VitaMed Surgicals delivered 40 motorized 5-function ICU beds and multipara monitors with full factory calibration dossiers in under three weeks.",
-    image: "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=256&q=80",
-    name: "Dr. Arvind Swaminathan",
-    role: "Chief of Biomedical Engineering",
-    company: "Apollo Healthcare",
+      "Vitamed Surgicals has been a reliable partner for our medical equipment requirements. Their professional coordination, product range and commitment to timely supply have made our procurement process more efficient.",
+    name: "Hospital Procurement Department",
   },
   {
+    title: "Quality You Can Depend On",
     quote:
-      "Their autoclaves and high-vacuum suction units perform flawlessly in demanding hospital settings. Direct Faridabad supply protected our clinical budget.",
-    image: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=256&q=80",
-    name: "Dr. Priya Nambiar",
-    role: "Lead Equipment Engineer",
-    company: "Max Healthcare",
+      "We appreciate the quality of medical and surgical products supplied by Vitamed Surgicals. Their attention to product specifications and understanding of healthcare requirements make them a dependable supplier.",
+    name: "Hospital Administrator",
   },
   {
+    title: "Professional Service & Support",
     quote:
-      "Electro-hydraulic OT tables arrived with complete CE documentation and shock-proof export crating. Reliability matches European tier-one apparatus.",
-    image: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=256&q=80",
-    name: "Dr. Tariq Al-Mansoor",
-    role: "Director of Surgical Logistics",
-    company: "Al-Noor Surgical",
+      "What distinguishes Vitamed Surgicals is their professional approach and responsiveness. Their team understands the urgency of hospital requirements and ensures smooth communication throughout the procurement process.",
+    name: "Medical Equipment Purchase Manager",
   },
   {
+    title: "Consistent Delivery Performance",
     quote:
-      "Horizontal CSSD sterilizers passed ministry inspection on day one. Every unit shipped with serialized QA logs and calibration certificates.",
-    image: "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=256&q=80",
-    name: "Dr. Marcus Vance",
-    role: "Medical Procurement Director",
-    company: "Global Relief Mission",
+      "Timely delivery is critical to uninterrupted hospital operations. Vitamed Surgicals has demonstrated excellent coordination and a customer-focused approach in handling our medical equipment requirements.",
+    name: "Healthcare Operations Manager",
   },
   {
+    title: "A Trusted Procurement Partner",
     quote:
-      "Stainless 304 ward holloware and surgical instruments consistently meet our sterile theatre protocols with zero corrosion across 24 months.",
-    image: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=256&q=80",
-    name: "Dr. Elena Kovacs",
-    role: "Head of CSSD",
-    company: "MedCare Europe",
+      "Our association with Vitamed Surgicals has been a positive experience. Their product knowledge, professional communication and commitment to customer satisfaction make them a valuable business partner.",
+    name: "Senior Procurement Executive",
   },
   {
+    title: "Comprehensive Product Portfolio",
     quote:
-      "Multipara ICU telemetry stations integrated cleanly into our 60-bed critical care wing with responsive engineering support.",
-    image: "https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=256&q=80",
-    name: "Dr. Meera Raghavan",
-    role: "ICU Operations Lead",
-    company: "Fortis Critical Care",
+      "Having access to a wide range of medical and surgical products through one supplier makes procurement considerably easier. Vitamed Surgicals has been helpful in addressing our diverse requirements.",
+    name: "Hospital Purchase Department",
   },
   {
+    title: "Responsive Customer Support",
     quote:
-      "48-hour dispatch and GeM portal readiness streamlined our entire 200-bed state hospital equipment procurement cycle.",
-    image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=256&q=80",
-    name: "Rajesh Kulkarni",
-    role: "Hospital Tender Officer",
-    company: "Sahyadri Network",
+      "We value suppliers who understand the importance of quick responses in a hospital environment. The team at Vitamed Surgicals has been approachable, responsive and professional in addressing our requirements.",
+    name: "Hospital Operations Head",
   },
   {
+    title: "Understanding Clinical Requirements",
     quote:
-      "Consistent pharma infusion quality and sterile disposable packs delivered on schedule across all four of our regional clinics.",
-    image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=256&q=80",
-    name: "Samuel Ochieng",
-    role: "Supply Chain Lead",
-    company: "Nairobi Regional",
+      "Vitamed Surgicals demonstrates a good understanding of the requirements of modern healthcare facilities. Their product recommendations and coordination have supported our equipment procurement needs.",
+    name: "Clinical Administration Manager",
   },
   {
+    title: "Commitment to Customer Satisfaction",
     quote:
-      "Direct OEM spare parts availability eliminated equipment downtime in our emergency trauma theatres.",
-    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=256&q=80",
-    name: "Henrik Lindqvist",
-    role: "Clinical Sourcing",
-    company: "Nordic MedSupply",
+      "Our experience with Vitamed Surgicals reflects a strong focus on customer relationships. Their willingness to understand specific requirements and coordinate suitable solutions is appreciated.",
+    name: "Hospital Management",
+  },
+  {
+    title: "Efficient Procurement Coordination",
+    quote:
+      "The procurement process requires accuracy, communication and dependable coordination. Vitamed Surgicals has maintained a professional approach while handling our medical and surgical equipment enquiries.",
+    name: "Procurement Head",
+  },
+  {
+    title: "Dependable Business Relationship",
+    quote:
+      "We appreciate the professional relationship we have developed with Vitamed Surgicals. Their consistent communication, product availability coordination and customer-oriented service make working with them convenient.",
+    name: "Healthcare Institution Representative",
+  },
+  {
+    title: "Supporting Better Healthcare Infrastructure",
+    quote:
+      "Reliable medical equipment suppliers play an important role in strengthening healthcare infrastructure. Vitamed Surgicals understands this responsibility and approaches its work with professionalism and dedication.",
+    name: "Hospital Director",
   },
 ];
 
@@ -112,9 +111,9 @@ export function TestimonialsSection({
     setGrain(c.toDataURL());
   }, []);
 
-  const firstColumn = items.slice(0, 3);
-  const secondColumn = items.slice(3, 6);
-  const thirdColumn = items.slice(6, 9);
+  const firstColumn = items.slice(0, 4);
+  const secondColumn = items.slice(4, 8);
+  const thirdColumn = items.slice(8, 12);
 
   return (
     <section className="relative w-full bg-white py-24 md:py-32 px-6 md:px-12 overflow-hidden">
@@ -132,10 +131,10 @@ export function TestimonialsSection({
 
       <div className="relative z-10 mx-auto max-w-[1312px]">
         <div className="mx-auto flex max-w-xl flex-col items-center justify-center gap-4 text-center">
-          <span className="doe-tag">05 · Voices from the Ward</span>
+          <span className="doe-tag">05 · Voices From Our Clients</span>
 
           <h2 className="font-editorial text-[clamp(40px,4.8vw,74px)] font-normal tracking-[-0.035em] leading-[0.98] text-[#0b0f0d]">
-            Trusted by <em className="italic font-light text-[#163f35]">hospital directors.</em>
+            Trusted by <em className="italic font-light text-[#163f35]">healthcare teams.</em>
           </h2>
         </div>
 
@@ -154,7 +153,7 @@ export function TestimonialsSection({
           >
             {firstColumn.map((testimonial, idx) => (
               <TestimonialsCard
-                key={testimonial.name}
+                key={testimonial.title}
                 testimonial={testimonial}
                 index={idx + 1}
               />
@@ -169,9 +168,9 @@ export function TestimonialsSection({
           >
             {secondColumn.map((testimonial, idx) => (
               <TestimonialsCard
-                key={testimonial.name}
+                key={testimonial.title}
                 testimonial={testimonial}
-                index={idx + 4}
+                index={idx + 5}
               />
             ))}
           </InfiniteSlider>
@@ -184,9 +183,9 @@ export function TestimonialsSection({
           >
             {thirdColumn.map((testimonial, idx) => (
               <TestimonialsCard
-                key={testimonial.name}
+                key={testimonial.title}
                 testimonial={testimonial}
-                index={idx + 7}
+                index={idx + 9}
               />
             ))}
           </InfiniteSlider>
@@ -208,7 +207,7 @@ function TestimonialsCard({
   testimonial: Testimonial;
   index?: number;
 }) {
-  const { quote, image, name, role, company } = testimonial;
+  const { title, quote, name, role, company } = testimonial;
   return (
     <figure
       className={cn(
@@ -242,32 +241,39 @@ function TestimonialsCard({
           <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-[#163f35]/70">
             NOTE · {String(index).padStart(2, "0")}
           </span>
-          <span className="font-serif text-2xl leading-none text-[#163f35]/40 select-none">
-            &ldquo;
-          </span>
         </div>
 
-        <blockquote className="text-sm sm:text-[15px] leading-relaxed text-[#0b0f0d]">
-          {quote}
+        <h3 className="font-editorial text-lg sm:text-xl font-normal tracking-[-0.02em] text-[#0b0f0d] mb-2">
+          {title}
+        </h3>
+
+        <blockquote className="text-sm leading-relaxed text-[#454c48]">
+          &ldquo;{quote}&rdquo;
         </blockquote>
 
-        <figcaption className="mt-6 pt-4 border-t border-dashed border-[rgba(22,63,53,0.18)] flex items-center gap-3">
-          <Avatar className="size-10 rounded-full border border-[rgba(22,63,53,0.2)] ring-2 ring-white/70">
-            <AvatarImage alt={`${name}'s profile picture`} src={image} />
-            <AvatarFallback className="bg-[#163f35] text-white text-xs">
-              {name.charAt(0)}
-            </AvatarFallback>
-          </Avatar>
+        <figcaption className="mt-6 pt-4 border-t border-dashed border-[rgba(22,63,53,0.18)] flex items-center gap-3.5">
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 40 40"
+            className="size-10 shrink-0 text-[#163f35]"
+            fill="currentColor"
+          >
+            <path d="M16.8 11.5c-4.9 1.7-8.1 5.8-8.1 11.1 0 3.7 2.4 6.2 5.6 6.2 3 0 5.2-2.2 5.2-5.1 0-2.7-1.9-4.7-4.5-4.9.4-2.3 1.9-4 4.1-4.9l-2.3-2.4zm14.5 0c-4.9 1.7-8.1 5.8-8.1 11.1 0 3.7 2.4 6.2 5.6 6.2 3 0 5.2-2.2 5.2-5.1 0-2.7-1.9-4.7-4.5-4.9.4-2.3 1.9-4 4.1-4.9l-2.3-2.4z" />
+          </svg>
           <div className="flex flex-col">
             <cite className="font-semibold text-sm text-[#0b0f0d] not-italic leading-tight">
               {name}
             </cite>
-            <span className="text-[#454c48] text-xs mt-0.5 leading-tight">
-              {role}
-              {company ? (
-                <span className="text-[#163f35] font-medium"> · {company}</span>
-              ) : null}
-            </span>
+            {(role || company) && (
+              <span className="text-[#454c48] text-xs mt-0.5 leading-tight">
+                {role}
+                {company ? (
+                  <span className="text-[#163f35] font-medium">
+                    {role ? ` · ${company}` : company}
+                  </span>
+                ) : null}
+              </span>
+            )}
           </div>
         </figcaption>
       </div>

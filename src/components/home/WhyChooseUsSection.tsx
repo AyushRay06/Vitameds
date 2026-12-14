@@ -7,33 +7,51 @@ import { ArrowUpRight } from "lucide-react";
 const PILLARS = [
   {
     num: "01",
-    title: "One-stop sourcing",
+    title: "One-Stop Supply",
     detail:
-      "Consolidate multiple categories into a single order — from disposables and dressings to ICU furniture and pharmaceuticals.",
+      "Choose from 1,500+ medical products across nine categories and combine them in a single order.",
   },
   {
     num: "02",
-    title: "Export-ready documentation",
+    title: "Certified Quality",
     detail:
-      "Commercial invoice, packing list, certificate of origin, and product registration or regulatory documents on request.",
+      "An ISO and CE certified company with a WHO-GMP verified plant.",
   },
   {
     num: "03",
-    title: "Competitive pricing",
+    title: "Export-Ready Documentation",
     detail:
-      "Direct relationships with globally trusted manufacturers and volume purchasing help us offer sharp quotations.",
+      "Commercial invoice, packing list and certificate of origin, with product registration and regulatory documents on request.",
   },
   {
     num: "04",
-    title: "Reliable logistics",
+    title: "Competitive Pricing",
     detail:
-      "Air, sea and courier shipments, with cold-chain handling for temperature-sensitive items.",
+      "Manufacturing strength and volume capabilities that help us offer sharp quotations.",
   },
   {
     num: "05",
-    title: "Responsive support",
+    title: "Reliable Global Logistics",
     detail:
-      "Quotes within 24 hours. Real people who answer your calls and emails.",
+      "Air, sea and courier shipments to 30+ countries, with cold-chain handling for temperature-sensitive products.",
+  },
+  {
+    num: "06",
+    title: "Responsive Support",
+    detail:
+      "A dedicated team to help from enquiry to delivery, with quotations within 24 hours.",
+  },
+  {
+    num: "07",
+    title: "Custom Branding & Packaging",
+    detail:
+      "Your brand and packaging requirements, available on selected products.",
+  },
+  {
+    num: "08",
+    title: "After-Sales Assistance",
+    detail:
+      "Support with installation guidance, spares and service queries for equipment.",
   },
 ];
 
@@ -51,13 +69,13 @@ export default function WhyChooseUsSection() {
               06 · Why Choose Us
             </span>
             <h2 className="font-editorial text-[clamp(40px,4.6vw,68px)] font-normal tracking-[-0.035em] leading-[0.98] text-white">
-              Sourcing built for{" "}
+              Quality you can trust.{" "}
               <em className="italic font-light text-[#f2efe6]/90">
-                speed &amp; certainty.
+                Supply you can count on.
               </em>
             </h2>
             <p className="text-sm sm:text-base text-[#f2efe6]/80 leading-relaxed max-w-md">
-              Genuine products, export-ready paperwork, and direct factory pricing designed to take friction out of global medical procurement.
+              From disposables to hospital furniture, get quality medical products, competitive pricing and export-ready documents from one trusted partner, delivered to 30+ countries.
             </p>
             <div className="pt-2">
               <Link
@@ -72,7 +90,7 @@ export default function WhyChooseUsSection() {
             </div>
           </div>
 
-          {/* Right 5 Architectural Rows */}
+          {/* Right 8 Architectural Rows */}
           <div className="lg:col-span-7 divide-y divide-white/18 border-y border-white/18">
             {PILLARS.map((item) => (
               <div

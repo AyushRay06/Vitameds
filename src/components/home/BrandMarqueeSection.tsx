@@ -33,16 +33,13 @@ export default function BrandMarqueeSection() {
   return (
     <section id="brands" className="relative w-full bg-white py-20 md:py-28 px-6 md:px-12">
       <div className="mx-auto max-w-[1312px]">
-        <div className="mb-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-end pb-8 border-b border-[rgba(11,15,13,0.13)]">
-          <div className="lg:col-span-7 space-y-3">
+        <div className="mb-10 pb-8 border-b border-[rgba(11,15,13,0.13)]">
+          <div className="space-y-3">
             <span className="doe-tag block">03 · OEM &amp; Clinical Compatibility</span>
             <h2 className="font-editorial text-[clamp(36px,4.2vw,60px)] font-normal tracking-[-0.035em] leading-[1.0] text-[#0b0f0d]">
               Integrated <em className="italic font-light text-[#163f35]">global brands.</em>
             </h2>
           </div>
-          <p className="lg:col-span-5 text-sm text-[#454c48] leading-relaxed lg:justify-self-end max-w-md">
-            Authorized supply and OEM compatibility across leading international clinical manufacturers.
-          </p>
         </div>
 
         {/* Pure Typographic Brand Name Marquee (no brand logos) */}
@@ -61,14 +58,9 @@ export default function BrandMarqueeSection() {
                 key={`${brand.name}-${idx}`}
                 className="inline-flex items-center gap-12"
               >
-                <div className="inline-flex flex-col">
-                  <span className="font-editorial text-2xl sm:text-3xl font-normal tracking-[-0.025em] text-[#0b0f0d]">
-                    {brand.name}
-                  </span>
-                  <span className="mt-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#163f35]">
-                    {brand.category}
-                  </span>
-                </div>
+                <span className="font-editorial text-2xl sm:text-3xl font-normal tracking-[-0.025em] text-[#0b0f0d]">
+                  {brand.name}
+                </span>
                 <span className="text-[#163f35]/30 text-xl font-light select-none" aria-hidden="true">
                   /
                 </span>

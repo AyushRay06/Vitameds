@@ -18,8 +18,7 @@ const SEGMENTS = [
     title: "Hospitals and clinics",
     tag: "TURNKEY & WARD SUPPLY",
     detail:
-      "Multi-specialty hospitals, ICU trauma wings, surgical centers, and outpatient clinics relying on consolidated, reliable equipment and consumable replenishment.",
-    supply: ["Motorized ICU Beds", "Patient Monitors", "Surgical Instruments"],
+      "Multi-specialty hospitals, ICU wings, and clinics sourcing Medical Devices, Medical Equipment, Hospital Furniture, Dressings, and Disposables from one dependable partner.",
     icon: Building2,
   },
   {
@@ -27,8 +26,7 @@ const SEGMENTS = [
     title: "Government and tender buyers",
     tag: "PUBLIC HEALTH PROCUREMENT",
     detail:
-      "Ministry of Health tenders, GeM portal procurement, and public hospital turnkey orders backed by complete BOQ itemization and regulatory dossiers.",
-    supply: ["ISO & CE Dossiers", "GeM Tender Support", "Factory Calibration"],
+      "Ministry of Health tenders, GeM portal procurement, and public hospital contracts backed by ISO, CE, and WHO-GMP plant documentation and full BOQ itemization.",
     icon: Landmark,
   },
   {
@@ -36,8 +34,7 @@ const SEGMENTS = [
     title: "NGOs and relief organisations",
     tag: "HUMANITARIAN & EMERGENCY",
     detail:
-      "Humanitarian health missions, emergency response kits, and mobile clinical camps requiring rapid air-freight readiness and ruggedized packaging.",
-    supply: ["Rapid Test Kits", "Sterile Dressings", "Emergency Field Kits"],
+      "Humanitarian health missions and relief agencies requiring Rapid Test Kits, Hospital Dressings, Medical Disposables, and Pharmaceuticals ready for urgent global dispatch.",
     icon: HeartHandshake,
   },
   {
@@ -45,8 +42,7 @@ const SEGMENTS = [
     title: "Pharmacies and distributors",
     tag: "REGIONAL WHOLESALE",
     detail:
-      "Regional medical wholesalers, retail pharmacy networks, and national stockists benefiting from volume pricing and consistent SKU availability.",
-    supply: ["Medical Disposables", "Pharma Formulations", "Private Label OEM"],
+      "Regional wholesalers, pharmacy chains, and national distributors stocking Pharmaceuticals, Medical Disposables, Rehabilitation Aids, and leading global brands.",
     icon: Store,
   },
   {
@@ -54,8 +50,7 @@ const SEGMENTS = [
     title: "Diagnostic labs",
     tag: "PATHOLOGY & TESTING",
     detail:
-      "Clinical pathology laboratories, rapid test centers, and automated diagnostic suites needing precision analyzers and cold-chain reagent handling.",
-    supply: ["Lab Analyzers", "Rapid Diagnostic Kits", "Cold-Chain Freight"],
+      "Clinical pathology laboratories and testing centers sourcing Laboratory Items, Rapid Test Kits, diagnostic devices, and cold-chain reagents.",
     icon: Microscope,
   },
   {
@@ -63,8 +58,7 @@ const SEGMENTS = [
     title: "Medical procurement agents",
     tag: "GLOBAL SOURCING DESKS",
     detail:
-      "International sourcing desks and institutional healthcare project consultants consolidating multi-category orders with 24-hour quotation turnaround.",
-    supply: ["24h Quotations", "Multi-Category LCL/FCL", "Export Paperwork"],
+      "International sourcing desks consolidating multi-category orders across all 9 divisions with competitive pricing, export-ready paperwork, and 24-hour quotes.",
     icon: BriefcaseMedical,
   },
 ];
@@ -86,8 +80,8 @@ export default function WhoWeServeSection() {
         <div className="mb-14 max-w-2xl space-y-3">
           <span className="doe-tag block">05 · Who We Serve</span>
           <h2 className="font-editorial text-[clamp(40px,4.8vw,74px)] font-normal tracking-[-0.035em] leading-[0.98] text-[#0b0f0d]">
-            Built for institutional{" "}
-            <em className="italic font-light text-[#163f35]">healthcare buyers.</em>
+            Trusted by those who{" "}
+            <em className="italic font-light text-[#163f35]">care for millions.</em>
           </h2>
         </div>
 
@@ -156,16 +150,6 @@ export default function WhoWeServeSection() {
                         <p className="text-sm text-[#454c48] leading-relaxed">
                           {seg.detail}
                         </p>
-                        <div className="flex flex-wrap gap-1.5 pt-2 border-t border-dashed border-[rgba(22,63,53,0.2)]">
-                          {seg.supply.map((item) => (
-                            <span
-                              key={item}
-                              className="inline-block border border-[rgba(22,63,53,0.18)] bg-white/85 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.06em] text-[#163f35]"
-                            >
-                              {item}
-                            </span>
-                          ))}
-                        </div>
                       </div>
                     </motion.div>
                   )}
@@ -277,7 +261,7 @@ export default function WhoWeServeSection() {
                   >
                     <div className="flex items-center justify-between mb-6">
                       <span className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-[#163f35]">
-                        DOSSIER {active.num} · {active.tag}
+                        {active.num} · {active.tag}
                       </span>
                       <span className="font-mono text-[10.5px] text-[#454c48]">
                         {activeIndex + 1} / {SEGMENTS.length}
@@ -297,17 +281,7 @@ export default function WhoWeServeSection() {
                       {active.detail}
                     </p>
 
-                    <div className="pt-5 border-t border-dashed border-[rgba(22,63,53,0.22)] flex flex-wrap items-center justify-between gap-3">
-                      <div className="flex flex-wrap gap-2">
-                        {active.supply.map((item) => (
-                          <span
-                            key={item}
-                            className="inline-block border border-[rgba(22,63,53,0.18)] bg-white/80 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.08em] text-[#163f35]"
-                          >
-                            {item}
-                          </span>
-                        ))}
-                      </div>
+                    <div className="pt-5 border-t border-dashed border-[rgba(22,63,53,0.22)] flex items-center justify-end">
                       <span className="inline-flex items-center gap-1 font-mono text-[10px] uppercase tracking-[0.12em] text-[#163f35]">
                         <span>Next</span>
                         <ArrowRight className="w-3 h-3" />

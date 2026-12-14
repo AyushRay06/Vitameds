@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import dynamic from "next/dynamic";
 import type { GlobeMarker } from "@/components/ui/3d-globe";
 
@@ -98,8 +98,6 @@ const STATS = [
 ];
 
 export default function GlobalPresenceSection() {
-  const [hoveredHub, setHoveredHub] = useState<string | null>(null);
-
   return (
     <section id="global" className="relative w-full bg-[#f2efe6] py-24 md:py-32 px-6 md:px-12">
       <div className="mx-auto max-w-[1312px]">
@@ -127,19 +125,7 @@ export default function GlobalPresenceSection() {
                   bumpScale: 4,
                   autoRotateSpeed: 1.8,
                 }}
-                onMarkerHover={(marker) => {
-                  setHoveredHub(marker?.label ?? null);
-                }}
               />
-            </div>
-
-            <div className="mt-2 flex items-center gap-2 text-[12px] font-mono text-[#454c48]">
-              <span className="inline-flex items-center gap-1.5">
-                <span className="w-2 h-2 rounded-full bg-[#163f35] animate-pulse" />
-                <strong className="text-[#0b0f0d]">
-                  {hoveredHub ?? "Faridabad Plant (HQ)"}
-                </strong>
-              </span>
             </div>
           </div>
 

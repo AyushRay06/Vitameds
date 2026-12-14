@@ -1,16 +1,18 @@
 "use client";
 
 import React from "react";
-import dynamic from "next/dynamic";
 import {
+  Accessibility,
   Activity,
   Bed,
   Cross,
+  FlaskConical,
   Microscope,
   Pill,
   Stethoscope,
   Syringe,
 } from "lucide-react";
+import dynamic from "next/dynamic";
 
 const UnscrunchPaperAbout = dynamic(
   () => import("@/components/ui/unscrunch-paper-about"),
@@ -18,13 +20,15 @@ const UnscrunchPaperAbout = dynamic(
 );
 
 const MARQUEE_ITEMS = [
-  { label: "ICU PATIENT MONITORS", icon: Activity },
-  { label: "PHARMA & STERILE INFUSIONS", icon: Pill },
-  { label: "MOTORIZED HOSPITAL BEDS", icon: Bed },
-  { label: "SURGICAL INSTRUMENTS & OT", icon: Stethoscope },
-  { label: "DIAGNOSTICS & ANALYZERS", icon: Microscope },
-  { label: "MEDICAL DISPOSABLES & PPE", icon: Syringe },
-  { label: "HOSPITAL DRESSINGS & CSSD", icon: Cross },
+  { label: "MEDICAL DEVICES", icon: Stethoscope },
+  { label: "MEDICAL EQUIPMENTS", icon: Activity },
+  { label: "HOSPITAL FURNITURE", icon: Bed },
+  { label: "RAPID TEST KITS", icon: Microscope },
+  { label: "PHARMACEUTICALS", icon: Pill },
+  { label: "MEDICAL DISPOSABLES", icon: Syringe },
+  { label: "HOSPITAL DRESSINGS", icon: Cross },
+  { label: "REHABILITATION AIDS", icon: Accessibility },
+  { label: "LABORATORY ITEMS", icon: FlaskConical },
 ];
 
 const RIBBON_TEAR_TOP =
