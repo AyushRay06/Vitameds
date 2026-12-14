@@ -13,33 +13,69 @@ export type PaperFaqItem = {
 export const DEFAULT_PAPER_FAQ_ITEMS: PaperFaqItem[] = [
   {
     num: "01",
-    question: "What regulatory certifications do VitaMed medical devices carry?",
+    question: "What is VitaMed Surgicals?",
     answer:
-      "All apparatus manufactured and supplied by VitaMed adheres to ISO 13485:2016 medical device quality management benchmarks, WHO-GMP guidelines, and European CE conformity. Dispatched units include verified factory calibration reports and technical dossiers.",
+      "VitaMed Surgicals is a global healthcare manufacturing and export company specializing in a comprehensive range of medical devices, hospital equipment, pharmaceuticals and healthcare products. We serve hospitals, healthcare institutions, distributors and importers across international markets.",
   },
   {
     num: "02",
-    question: "How do you support institutional tenders and GeM portal procurement?",
+    question: "What range of products does VitaMed Surgicals manufacture and export?",
     answer:
-      "VitaMed Surgicals is an authorized, registered vendor on the Government e-Marketplace (GeM) and frequently bids on public health and hospital turnkey tenders. We supply full technical dossiers, BOQ itemization, and OEM manufacturer authorization certificates.",
+      "Our extensive product portfolio includes medical devices, medical equipment, hospital furniture, surgical disposables, rapid test kits, pharmaceuticals, hospital dressings, medical consumables and other essential healthcare products.",
   },
   {
     num: "03",
-    question: "What is the warranty coverage and spare parts turnaround time?",
+    question: "In how many countries does VitaMed Surgicals operate?",
     answer:
-      "Every device includes a 12 to 24-month comprehensive OEM warranty. Operating our central manufacturing plant in Sector 24, Faridabad allows us to dispatch emergency circuit boards, sensors, and mechanical spares within 24 to 48 hours.",
+      "VitaMed Surgicals has an international presence, manufacturing and exporting healthcare products to more than 30 countries. We continuously work towards expanding our global footprint and building long-term relationships with international business partners.",
   },
   {
     num: "04",
-    question: "Can equipment voltages and plug types be customized for export?",
+    question: "What quality certifications does VitaMed Surgicals hold?",
     answer:
-      "Yes. International shipments across 25+ countries in the Middle East, Africa, Europe, and Asia can be configured for 110V/60Hz or 220V–240V/50Hz electrical standards with regional plug configurations and bilingual user manuals.",
+      "Our quality and regulatory credentials include ISO, CE and WHO-GMP certifications. We emphasize quality management, product compliance and applicable manufacturing standards across our operations. Relevant certification details are available based on product and manufacturing facility.",
   },
   {
     num: "05",
-    question: "Do you offer on-site clinical installation and biomedical staff training?",
+    question: "Does VitaMed Surgicals offer private labelling and OEM manufacturing?",
     answer:
-      "Yes. For turnkey ward installations, motorized ICU beds, and CSSD central autoclave setups, our certified biomedical engineers provide full on-site unboxing, technical calibration, safety testing, and staff operational training.",
+      "Yes. We offer private labelling and OEM manufacturing solutions for eligible product categories. International distributors, importers and healthcare businesses can explore customized branding, product packaging and labelling options to develop their own healthcare product portfolios.",
+  },
+  {
+    num: "06",
+    question: "Who are VitaMed Surgicals' primary customers?",
+    answer:
+      "We serve a diverse range of customers, including multispecialty hospitals, government healthcare institutions, private clinics, diagnostic laboratories, pharmacies, medical distributors, importers, wholesalers, NGOs and healthcare procurement organizations.",
+  },
+  {
+    num: "07",
+    question: "Does VitaMed Surgicals undertake bulk and institutional orders?",
+    answer:
+      "Yes. We cater to bulk procurement requirements, institutional orders and international export enquiries. Our team coordinates product specifications, quantities, commercial terms and shipment arrangements according to customer requirements.",
+  },
+  {
+    num: "08",
+    question: "Can buyers source multiple healthcare product categories through VitaMed Surgicals?",
+    answer:
+      "Yes. Our diversified product portfolio enables customers to source medical devices, hospital equipment, furniture, surgical disposables, diagnostic kits, pharmaceuticals, hospital dressings and consumables through one business partner.",
+  },
+  {
+    num: "09",
+    question: "How can I obtain product catalogues, technical specifications and quotations?",
+    answer:
+      "You can contact our team with your required product categories, specifications and quantities. We assist with available catalogues, technical documentation, pricing enquiries and customized quotations.",
+  },
+  {
+    num: "10",
+    question: "What are the minimum order quantities for private-label manufacturing?",
+    answer:
+      "Minimum order quantities vary depending on the product category, packaging requirements, customization level and manufacturing specifications. Our team can provide product-specific MOQ details and commercial quotations upon enquiry.",
+  },
+  {
+    num: "11",
+    question: "How can I contact VitaMed Surgicals for business enquiries?",
+    answer:
+      "For product sourcing, private-label manufacturing, OEM requirements, bulk orders or international exports, you can reach our team through the Contact Us section of our website. We welcome business enquiries from across the globe.",
   },
 ];
 
@@ -387,9 +423,10 @@ export default function PaperTearFaq({
   seed = 11,
   ctaLabel = "Request OEM Dossier & RFQ",
   ctaHref = "#contact",
-  ctaNote = "Need tender BOQs, calibration certificates, or custom export specs?",
+  ctaNote = "Your Healthcare Sourcing Starts Here",
+  ctaSubnote = "Tell us your requirements. We will help you explore manufacturing, private labelling and export opportunities.",
   className = "",
-}: PaperTearFaqProps) {
+}: PaperTearFaqProps & { ctaSubnote?: string }) {
   const uid = React.useId().replace(/[^a-zA-Z0-9]/g, "");
   const rootRef = React.useRef<HTMLElement>(null);
   const svgRef = React.useRef<SVGSVGElement>(null);
@@ -854,9 +891,9 @@ export default function PaperTearFaq({
             <span className="ptf-eyebrow">{eyebrow}</span>
             {heading ?? (
               <h2 className="ptf-title font-editorial">
-                Institutional{" "}
+                Frequently Asked{" "}
                 <em className="italic font-light text-[#f2efe6]/90">
-                  standards.
+                  Questions.
                 </em>
               </h2>
             )}
@@ -899,7 +936,10 @@ export default function PaperTearFaq({
       {/* Cream Paper Reveal Underneath the Bottom Tear */}
       <div className="ptf-under">
         <div className="ptf-under-inner">
-          <p className="ptf-under-note">{ctaNote}</p>
+          <div className="space-y-1">
+            <p className="ptf-under-note font-semibold">{ctaNote}</p>
+            <p className="text-xs sm:text-sm text-[#454c48] max-w-2xl">{ctaSubnote}</p>
+          </div>
           <Link href={ctaHref} className="ptf-under-cta">
             <span>{ctaLabel}</span>
             <span aria-hidden="true">→</span>
